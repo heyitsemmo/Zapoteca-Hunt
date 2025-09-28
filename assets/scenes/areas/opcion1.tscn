@@ -1,0 +1,58 @@
+[gd_scene load_steps=3 format=3 uid="uid://bk5dlmdoyqkl4"]
+
+[ext_resource type="Script" uid="uid://cu4ly31ngflo6" path="res://assets/scripts/cobarde.gd" id="1_n6g4n"]
+[ext_resource type="Texture2D" uid="uid://b43lfj0ynqpih" path="res://assets/sprites/triste.png" id="2_wboer"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n6g4n")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.24700001
+anchor_top = 0.809
+anchor_right = 0.24700001
+anchor_bottom = 0.809
+offset_left = -138.544
+offset_top = -69.231995
+offset_right = 208.456
+offset_bottom = 69.768005
+theme_override_font_sizes/font_size = 50
+text = "MAL FINAL"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.69100004
+anchor_top = 0.363
+anchor_right = 0.69100004
+anchor_bottom = 0.363
+offset_left = -290.03204
+offset_top = -147.224
+offset_right = 290.96796
+offset_bottom = 146.776
+theme_override_font_sizes/font_size = 70
+text = "Te salvaste, 
+tu familia murio, 
+estas solo ahora."
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(264, 266)
+scale = Vector2(1.2421875, 1.234375)
+texture = ExtResource("2_wboer")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

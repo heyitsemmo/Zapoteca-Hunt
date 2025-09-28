@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3 uid="uid://bnxnqr16an53m"]
+
+[ext_resource type="Texture2D" uid="uid://0v3prqa3y83j" path="res://assets/sprites/R.jpeg" id="1_60ijb"]
+[ext_resource type="Script" uid="uid://dfa72bt1de44g" path="res://assets/scripts/inicio.gd" id="1_li3ol"]
+[ext_resource type="FontFile" uid="uid://bnxay1ucelh85" path="res://assets/sprites/Witchwoode-Regular.ttf" id="2_li3ol"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2hext"]
+texture = ExtResource("1_60ijb")
+modulate_color = Color(0.24998842, 0.24998842, 0.24998842, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uholh"]
+bg_color = Color(0.16006818, 0.25996664, 0.20642906, 1)
+shadow_size = 10
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_li3ol")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_2hext")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.67200005
+anchor_right = 0.5
+anchor_bottom = 0.67200005
+offset_left = -256.0
+offset_top = -67.456024
+offset_right = 277.0
+offset_bottom = 67.543976
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_uholh")
+text = "Empezar juego"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -264.0
+offset_top = 62.0
+offset_right = 264.0
+offset_bottom = 158.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_li3ol")
+theme_override_font_sizes/font_size = 150
+text = "Zapotec Hunter"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_start_pressed"]

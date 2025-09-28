@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3 uid="uid://c1djymqt0ax10"]
+
+[ext_resource type="Script" uid="uid://jyi6fgbu5tea" path="res://assets/scripts/muerte.gd" id="1_kec0m"]
+[ext_resource type="Texture2D" uid="uid://dmxdr1by7imvc" path="res://assets/sprites/379884.jpg" id="1_ysukw"]
+[ext_resource type="FontFile" uid="uid://bnxay1ucelh85" path="res://assets/sprites/Witchwoode-Regular.ttf" id="2_kec0m"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_txxwi"]
+texture = ExtResource("1_ysukw")
+modulate_color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kec0m")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_txxwi")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.23400001
+anchor_right = 0.5
+anchor_bottom = 0.23400001
+offset_left = -334.0
+offset_top = -68.632
+offset_right = 339.0
+offset_bottom = 68.368
+theme_override_fonts/font = ExtResource("2_kec0m")
+theme_override_font_sizes/font_size = 100
+text = "HAZ  MUERTO"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.521
+anchor_top = 0.614
+anchor_right = 0.521
+anchor_bottom = 0.614
+offset_left = -283.19202
+offset_top = -65.87201
+offset_right = 283.80798
+offset_bottom = 66.12799
+theme_override_font_sizes/font_size = 70
+text = "REINICIAR"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
